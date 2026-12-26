@@ -1,7 +1,14 @@
+<div align="center">
+
 # Semper Paratus
+
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge.svg)](https://themes.omarchy.org/themes/semper-paratus)
+
+</div>
 
 A dark Omarchy theme inspired by U.S. Coast Guard search-and-rescue operations in heavy Pacific squalls. Built from deep trench charcoal, cold searchlight mist, and an international-orange signal flare accent.
 
+## Preview
 ![Semper Paratus desktop preview: Searchlight Contact wallpaper with palette readout, Neovim, and stock Omarchy bar](preview.png)
 
 ## Install
